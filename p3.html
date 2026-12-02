@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Solution Provider - Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf0ff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        p {
+            text-align: center;
+        }
+
+        form {
+            background-color: white;
+            max-width: 550px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        input[type="radio"],
+        input[type="checkbox"] {
+            width: auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            background-color: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button[type="reset"] {
+            background-color: gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>AI Solution Provider</h1>
+    <p>AI Service Registration Form</p>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- Text Input -->
+        <label>Full Name:</label>
+        <input type="text" name="name"
+               placeholder="Enter your name" required>
+
+        <!-- Email -->
+        <label>Email Address:</label>
+        <input type="email" name="email"
+               placeholder="Enter your email" required>
+
+        <!-- Password -->
+        <label>Password:</label>
+        <input type="password" name="password"
+               minlength="8" required>
+
+        <!-- Number -->
+        <label>Phone Number:</label>
+        <input type="number" name="phone"
+               placeholder="Enter phone number"
+               min="1000000000" max="9999999999" required>
+
+        <!-- Date -->
+        <label>Project Start Date:</label>
+        <input type="date" name="date" required>
+
+        <!-- Radio Buttons -->
+        <label>Customer Type:</label>
+        <input type="radio" name="customer"
+               value="individual" required> Individual
+
+        <input type="radio" name="customer"
+               value="business"> Business
+
+        <!-- Checkboxes -->
+        <label>Choose AI Services:</label>
+        <input type="checkbox" name="service"
+               value="machine learning"> Machine Learning
+
+        <input type="checkbox" name="service"
+               value="chatbot"> AI Chatbot
+
+        <input type="checkbox" name="service"
+               value="computer vision"> Computer Vision
+
+        <input type="checkbox" name="service"
+               value="data analysis"> Data Analysis
+
+        <!-- Select -->
+        <label>Project Category:</label>
+        <select name="category" required>
+            <option value="">Select Category</option>
+            <option>Healthcare</option>
+            <option>Education</option>
+            <option>Business</option>
+            <option>Finance</option>
+            <option>Other</option>
+        </select>
+
+        <!-- Textarea -->
+        <label>Project Description:</label>
+        <textarea name="description" rows="5"
+                  placeholder="Describe your AI project"
+                  required></textarea>
+
+        <!-- File Input -->
+        <label>Upload Project Document:</label>
+        <input type="file" name="document"
+               accept=".pdf,.doc,.docx">
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+
+</body>
+</html>
